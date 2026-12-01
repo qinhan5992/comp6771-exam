@@ -1,0 +1,2 @@
+/usr/bin/ar qc libq3.a CMakeFiles/q3.dir/src/q3.cpp.o
+/usr/bin/ranlib libq3.a

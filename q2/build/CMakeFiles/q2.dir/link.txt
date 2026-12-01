@@ -1,0 +1,2 @@
+/usr/bin/ar qc libq2.a CMakeFiles/q2.dir/src/q2.cpp.o
+/usr/bin/ranlib libq2.a

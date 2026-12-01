@@ -1,1 +1,8 @@
 [Replace this with your answer]
+
+copy construct build new object
+
+move construct move and destruct the original object
+
+
+//

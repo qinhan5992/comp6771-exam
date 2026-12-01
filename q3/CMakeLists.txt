@@ -4,7 +4,7 @@
 
 # this must be the first line of a CMake script.
 # sets the lowerbound on what CMake version can be used.
-cmake_minimum_required(VERSION 3.0)
+cmake_minimum_required(VERSION 3.5)
 
 # the name of this CMake project and what language it uses
 # we could list more languages if we were using more.

@@ -1,0 +1,6 @@
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/catch2_main.dir
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/q2.dir
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/q2_test.dir
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/test.dir
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/edit_cache.dir
+/Users/qinhan/Documents/6771/exam-sample/q2/build/CMakeFiles/rebuild_cache.dir

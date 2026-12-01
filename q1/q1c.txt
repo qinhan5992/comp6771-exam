@@ -1,1 +1,4 @@
 [Replace this with your answer]
+stack memory allocate
+heap memory allocate
+

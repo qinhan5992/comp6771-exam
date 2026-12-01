@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/q3_test.dir/src/q3.test.cpp.o -o q3_test  libcatch2_main.a libq3.a libcatch2_main.a

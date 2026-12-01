@@ -1,1 +1,2 @@
 [Replace this with your answer]
+A class is default-constructible if it has an accessible constructor that can be called with no arguments.

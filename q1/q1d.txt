@@ -1,1 +1,30 @@
-[Replace this with your answer]
+template<typename T>
+class Container {
+    T* elements;
+    size_t size;
+public:
+    Container(size_t n) :
+    size(n),
+    elements(new T[n]) {}
+
+    ~Container() {
+        delete[] elements;
+    }
+
+    T& operator[](size_t index) {
+        return elements[index];
+    }
+
+    const T& operator[](size_t index) const {
+        return elements[index];
+        }
+
+    };
+
+    // What happens when you try to instantiate Container<std::string>?
+
+
+
+    // Explain the issue and how to fix it.
+
+    std::string is not a pointer and it can not match the template

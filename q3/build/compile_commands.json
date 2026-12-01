@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/qinhan/Documents/6771/exam-sample/q3/build",
+  "command": "/usr/bin/c++  -I/Users/qinhan/Documents/6771/exam-sample/q3/lib -std=c++20 -arch arm64 -o CMakeFiles/catch2_main.dir/lib/catch2_main.cpp.o -c /Users/qinhan/Documents/6771/exam-sample/q3/lib/catch2_main.cpp",
+  "file": "/Users/qinhan/Documents/6771/exam-sample/q3/lib/catch2_main.cpp",
+  "output": "CMakeFiles/catch2_main.dir/lib/catch2_main.cpp.o"
+},
+{
+  "directory": "/Users/qinhan/Documents/6771/exam-sample/q3/build",
+  "command": "/usr/bin/c++  -I/Users/qinhan/Documents/6771/exam-sample/q3/lib -std=c++20 -arch arm64 -o CMakeFiles/q3.dir/src/q3.cpp.o -c /Users/qinhan/Documents/6771/exam-sample/q3/src/q3.cpp",
+  "file": "/Users/qinhan/Documents/6771/exam-sample/q3/src/q3.cpp",
+  "output": "CMakeFiles/q3.dir/src/q3.cpp.o"
+},
+{
+  "directory": "/Users/qinhan/Documents/6771/exam-sample/q3/build",
+  "command": "/usr/bin/c++  -I/Users/qinhan/Documents/6771/exam-sample/q3/lib -std=c++20 -arch arm64 -o CMakeFiles/q3_test.dir/src/q3.test.cpp.o -c /Users/qinhan/Documents/6771/exam-sample/q3/src/q3.test.cpp",
+  "file": "/Users/qinhan/Documents/6771/exam-sample/q3/src/q3.test.cpp",
+  "output": "CMakeFiles/q3_test.dir/src/q3.test.cpp.o"
+}
+]
